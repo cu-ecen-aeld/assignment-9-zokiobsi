@@ -8,7 +8,7 @@ SRC_URI = "git://git@github.com/zokiobsi/-aesd-assignment3-zokiobsi.git;protocol
 
 PV = "1.0+git${SRCPV}"
 # TODO: set to reference a specific commit hash in your assignment repo
-SRCREV = "1fee12065337bac77aad4b4d249a0484f7138358"
+SRCREV = "b810c3b37757f37702805e607105378252deffc6"
 
 # This sets your staging directory based on WORKDIR, where WORKDIR is defined at 
 # https://docs.yoctoproject.org/ref-manual/variables.html?highlight=workdir#term-WORKDIR

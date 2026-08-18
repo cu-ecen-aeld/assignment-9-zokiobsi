@@ -16,7 +16,7 @@ SRC_URI = "git://git@github.com/zokiobsi/-aesd-assignment3-zokiobsi.git;protocol
 
 # Modify these as desired
 PV = "1.0+git${SRCPV}"
-SRCREV = "1fee12065337bac77aad4b4d249a0484f7138358"
+SRCREV = "b810c3b37757f37702805e607105378252deffc6"
 
 S = "${WORKDIR}/git/aesd-char-driver"
 
